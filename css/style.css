@@ -1,0 +1,78 @@
+.back .one {
+  background-image: url("../images/6a283a8e1dfaa3ea4a72dd3085916cd784d38051.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  width: 100%;
+  padding: 44px 350px 29px 10px;
+  border-radius: 20px;
+}
+.back .two {
+  background-image: url("../images/Rectangle\ 9\ \(3\).png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  width: 100%;
+  padding: 44px 350px 29px 10px;
+  border-radius: 20px;
+}
+.back .btn {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 30px;
+  color: white;
+}
+.backs .three {
+  background-image: url("../images/Rectangle\ 10.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  width: 100%;
+  padding: 44px 133px 22px 27px;
+  border-radius: 20px;
+}
+.backs .four {
+  background-image: url("../images/Rectangle\ 11.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  width: 100%;
+  padding: 44px 133px 22px 27px;
+  border-radius: 20px;
+}
+.backs .five {
+  background-image: url("../images/Rectangle\ 12.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  width: 100%;
+  padding: 44px 133px 22px 27px;
+  border-radius: 20px;
+}
+@media (max-width: 1231px) {
+  .back .one {
+    grid-template-columns: 1fr;
+    padding: auto;
+  }
+  .back .two {
+    grid-template-columns: 1fr;
+    padding: auto;
+  }
+  .backs .three {
+    grid-template-columns: 1fr;
+    padding: auto;
+  }
+  .backs .four {
+    grid-template-columns: 1fr;
+    padding: auto;
+  }
+  .backs .five {
+    grid-template-columns: 1fr;
+    padding: auto;
+  }
+  .parents {
+    flex-direction: column;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+}
